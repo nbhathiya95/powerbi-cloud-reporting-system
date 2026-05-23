@@ -1,5 +1,9 @@
 # Power BI Cloud Reporting System (End-to-End Automation)
 
+![Power BI](https://img.shields.io/badge/PowerBI-Dashboard-yellow)
+![Cloud](https://img.shields.io/badge/Cloud-Automation-blue)
+![Analytics](https://img.shields.io/badge/Data-Analytics-success)
+
 ## Overview
 
 This project demonstrates an enterprise-level **automated cloud reporting system** integrating Power BI, SharePoint/OneDrive, Excel automation, Outlook email processing, and Microsoft Power Automate workflows.
@@ -258,3 +262,5 @@ powerbi-cloud-reporting-system/
 │ ├── power_automate
 │ └── datamodel
 └── README.md
+
+---
